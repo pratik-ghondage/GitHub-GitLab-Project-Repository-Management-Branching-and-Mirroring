@@ -4,12 +4,16 @@ In this project, I performed two practical tasks to understand real-world versio
 The goal was to practice repository creation, branching, pull requests, and repository mirroring between platforms.
 
 ## Task 1: GitHub Repository Setup and Collaboration Workflow
+
 ![S](./images/Task1.png) 
+
 ### Objective
 - Create public and private repositories on GitHub  
 - Work with branches locally  
-- Push changes and merge them using Pull Requests 
-![S](./images/A1.png) 
+- Push changes and merge them using Pull Requests
+- 
+![S](./images/A1.png)
+
 ### GitHub Branching
 
 - User clones GitHub private repo  
@@ -69,6 +73,7 @@ git add .
 git commit -m "Second commit"
 ```
 ![S](./images/Screenshot%202026-02-03%20123559.png) 
+
 ### Local Development and Commits
 
 
@@ -80,7 +85,9 @@ git checkout main
 git push origin dev
 ```
 ![S](./images/first_pull.png) 
+
 Then, from the GitHub UI, I raised a Pull Request (PR) to merge the `dev` branch into the `main` branch.
+
 ![S](./images/pull%20request.png) 
 
 ### Pull Request Creation and Merge
@@ -190,6 +197,7 @@ Through this project, I successfully completed both tasks:
 - Practiced GitHub branching and pull request workflows  
 - Learned GitLab repository creation and mirroring  
 - Understood how cross-platform repository synchronization works in real projects  
+
 
 
 
